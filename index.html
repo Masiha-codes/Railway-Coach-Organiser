@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Railway Coach Organiser</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🚆 Railway Coach Organiser</h1>
+        <p>Manage your railway coaches with ease</p>
+    </header>
+
+    <main>
+        <section class="train-section">
+            <h2>Train Coach Arrangement</h2>
+
+            <div id="train" class="train">
+                <div class="engine">🚂<br>Engine</div>
+                <div id="coaches" class="coaches"></div>
+            </div>
+
+            <p id="message">Welcome! Add your first coach.</p>
+        </section>
+
+        <section class="controls">
+            <h2>Coach Management</h2>
+
+            <input type="text" id="coachName"
+                   placeholder="Enter coach name (e.g. S1)">
+
+            <div class="buttons">
+                <button onclick="addCoach()">➕ Add Coach</button>
+                <button onclick="removeCoach()">➖ Remove Coach</button>
+                <button onclick="searchCoach()">🔍 Search Coach</button>
+                <button onclick="displayCoaches()">📋 Display Coaches</button>
+            </div>
+
+            <h3>Total Coaches: <span id="count">0</span></h3>
+
+            <div id="output"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Data Structures Mini Project | Doubly Linked List</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
